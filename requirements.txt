@@ -1,0 +1,5 @@
+# (no LLM support)
+regex
+
+# LLM Support (Gemini)
+google-generativeai
